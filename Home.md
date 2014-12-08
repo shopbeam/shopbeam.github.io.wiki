@@ -1,0 +1,1 @@
+Welcome to Shopbeam's AdShops Integration Wiki
