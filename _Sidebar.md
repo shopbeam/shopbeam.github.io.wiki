@@ -1,7 +1,9 @@
-# HTML5
-### Double Click for Publishers
-### Flite + Double Click for Publishers
+# Integration
 
-# Flash
-### Double Click for Publishers
-### Flite + Double Click for Publishers
+### HTML5
+* Double Click for Publishers
+* Flite + Double Click for Publishers
+
+### Flash 
+* Double Click for Publishers
+* Flite + Double Click for Publishers
