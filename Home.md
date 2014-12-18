@@ -1,6 +1,6 @@
-Welcome to Shopbeam's AdShops Integration Wiki
+# Welcome to Shopbeam's Wiki
 
-# Integration
+## Integration
 
 ### HTML5
 * Double Click for Publishers
