@@ -1,4 +1,4 @@
-# Welcome to Shopbeam's Wiki
+# Shopbeam Wiki
 
 ## Integration
 
