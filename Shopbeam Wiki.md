@@ -1,5 +1,3 @@
-# Shopbeam Wiki
-
 ## Integration
 
 ### HTML5
