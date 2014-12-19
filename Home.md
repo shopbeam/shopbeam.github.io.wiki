@@ -8,7 +8,7 @@ The Shopbeam 'widget' is the element that is embedded onto a hosting site's page
 
 ### Navigation
 
-Ad Server Usage
+[Ad Server Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
 Creative Studio Usage
 Ad Server Usage
 Creative Studio Usage
