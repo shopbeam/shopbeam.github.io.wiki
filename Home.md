@@ -6,5 +6,10 @@ Shopbeam adds eCommerce capabilities to any Advertisement. A page element such a
 
 The Shopbeam 'widget' is the element that is embedded onto a hosting site's page or served over an ad network which the user can interact with to begin their on-site shopping experience. The Shopbeam widget can be either an html image made active with javascript or a flash swf.
 
-# Ad Server Usage
-# Creative Studio Usage
+### Navigation
+
+Ad Server Usage
+Creative Studio Usage
+Ad Server Usage
+Creative Studio Usage
+
