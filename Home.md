@@ -1,12 +1,8 @@
-# Shopbeam
+### Product
 
-Shopbeam adds eCommerce capabilities to any Advertisement. A page element such as an image or flash movie, once Shopbeam enabled, becomes the entry point to an on-site shopping experience with product detail views, a cart, and a checkout all accessible without leaving the page.
+Shopbeam adds eCommerce capabilities to any Advertisement. A page element such as an image or flash movie, once Shopbeam enabled, becomes the entry point to an on-site shopping experience with product detail views, a cart, and a checkout all accessible without leaving the page. The Shopbeam 'widget' is the element that is embedded onto a hosting site's page or served over an ad network which the user can interact with to begin their on-site shopping experience. The Shopbeam widget can be either an html image made active with javascript or a flash swf.
 
-### The Shopbeam Widget
-
-The Shopbeam 'widget' is the element that is embedded onto a hosting site's page or served over an ad network which the user can interact with to begin their on-site shopping experience. The Shopbeam widget can be either an html image made active with javascript or a flash swf.
-
-### Navigation
+### Integration Guide
 
 [Ad Server Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
 Creative Studio Usage
