@@ -6,10 +6,9 @@ Shopbeam adds eCommerce capabilities to any website. A page element such as an i
 
 The Shopbeam 'widget' is the element that is embedded onto a hosting site's page or served over an ad network which the user can interact with to begin their on-site shopping experience. The Shopbeam widget can be either an html image made active with javascript or a flash swf. The instructions below are for creating and embedding a flash swf Shopbeam widget.
 
-Usage
------
+### Usage
 
-#### Linking MovieClips to Shopbeam products
+Linking MovieClips to Shopbeam products
 
 In "YourDocumentClass" file instantiate the Shopbeam library with your API key. Once instantiated call the onClickGoToProduct function of your Shopbeam object passing the MovieClip name and product ID as arguments to wire up a MovieClip to the Shopbeam product lightbox like:
 
