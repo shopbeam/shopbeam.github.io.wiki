@@ -2,15 +2,15 @@
 
 1. In your Flite dashboard add a new "HTML5 Ad" item.
 
-  ![create new html5 ad](http://www.shopbeam.github.io/img/flite-create-new-html5.png)
+  ![create new html5 ad](http://shopbeam.github.io/examples/img/flite-create-new-html5.png)
 
 2. Set Width and Height the same as in your flash project.
 
-  ![set the size](http://www.shopbeam.github.io/img/flite-set-size.png)
+  ![set the size](http://shopbeam.github.io/examples/img/flite-set-size.png)
 
 3. Add a WebView component in the body, set the same width and height if it were necesary.
 
-  ![use WebView component](http://www.shopbeam.github.io/img/flite-webview.png)
+  ![use WebView component](http://shopbeam.github.io/examples/img/flite-webview.png)
 
 4. Paste this code into the WebView Javascript textarea:
   
