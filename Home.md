@@ -5,5 +5,6 @@ Shopbeam adds eCommerce capabilities to any Advertisement or Content on Site. A 
 ### Integration Guide
 
 * [Embed Process](https://github.com/shopbeam/shopbeam.github.io/wiki/Embed-Process)
+* [Parent Page Requirements](https://github.com/shopbeam/shopbeam.github.io/wiki/Parent-Page-Requirements)
 * [Ad Server Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
 * [Creative Studio Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
