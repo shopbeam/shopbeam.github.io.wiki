@@ -32,10 +32,10 @@ You can find the com.shopbeam Actionscript library source file in the example on
 
 In order for MovieClips to link to Shopbeam products, ensure your MovieClips have instance names (for the example above: movieClip1 and movieClip2). Once you have your MovieClip instance name you need a product ID to pair with it. To get a product ID, please fill out our request form at http://www.shopbeam.com/request with the required info.
 
-> For testing purposes you can use the following
+> For testing purposes you can use the following:
 >
-> Email: widgetExample@shopbeam.com  
-> Password: widgetExample
+> ApiKey: a47db8fc-e16f-47d3-86d8-a2b6a4e2e5dd
+> Product ID: 9184549
 
 Once you have both a MovieClip instance name and a product ID you can call the Actionscript function `shopbeam.onClickGoToProduct` passing your MovieClip instance name and the product ID as function arguments which will make those MovieClips link to products in Shopbeam on-site product modals. 
 
