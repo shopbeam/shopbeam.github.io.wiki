@@ -1,4 +1,4 @@
-# Shopbeam Integration Guide
+# Shopbeam
 
 Shopbeam adds eCommerce capabilities to any Advertisement. A page element such as an image or flash movie, once Shopbeam enabled, becomes the entry point to an on-site shopping experience with product detail views, a cart, and a checkout all accessible without leaving the page.
 
