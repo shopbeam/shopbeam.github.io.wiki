@@ -45,14 +45,14 @@
 
 5. Save and Publish
 
-  ![paste js code and save](http://www.shopbeam.github.io/img/flite-webview-js-save.png)
+  ![paste js code and save](http://shopbeam.github.io/examples/img/flite-webview-js-save.png)
 
 6. Click on TRAFFIC on the top of the page, then click on Placements, click on Make New, and then Generate Tags.
 
-  ![placement section](http://www.shopbeam.github.io/img/flite-placement.png)
+  ![placement section](http://shopbeam.github.io/examples/img/flite-placement.png)
 
 7. Copy the tags code, and paste in the page you want to publish the AD.
 
-  ![copy the tags code](http://www.shopbeam.github.io/img/flite-placement-tag.png)
+  ![copy the tags code](http://shopbeam.github.io/examples/img/flite-placement-tag.png)
 
 You can find a working example here <http://yaplas.github.io/flite-javascript-only.html>
