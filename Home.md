@@ -4,8 +4,7 @@ Shopbeam adds eCommerce capabilities to any Advertisement. A page element such a
 
 ### Integration Guide
 
-[Ad Server Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
-Creative Studio Usage
-Ad Server Usage
-Creative Studio Usage
-
+* [Ad Server Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
+* [Creative Studio Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
+* [Ad Server Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
+* [Creative Studio Usage](https://github.com/shopbeam/shopbeam.github.io/wiki/Ad-Server-Usage)
