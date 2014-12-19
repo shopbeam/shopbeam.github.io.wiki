@@ -6,7 +6,7 @@
 
 #### Linking MovieClips to Shopbeam Products
 
-In "YourDocumentClass" file instantiate the Shopbeam library with your API key. Once instantiated call the onClickGoToProduct function of your Shopbeam object passing the MovieClip name and product ID as arguments to wire up a MovieClip to the Shopbeam product lightbox like:
+In "YourDocumentClass" file instantiate the Shopbeam library with your API key. Once instantiated call the onClickGoToProduct function of your Shopbeam object passing the MovieClip name and product ID as arguments to wire up a MovieClip to the Shopbeam product modal like:
 
 ``` as
 import com.shopbeam.*;
@@ -28,11 +28,11 @@ public class YourDocumentClass extends MovieClip {
 }
 ```
 
-You can find the com.shopbeam Actionscript library source file in the example on this repo  here: https://raw.githubusercontent.com/yaplas/yaplas.github.io/master/com/shopbeam/Shopbeam.as.
+You can find the com.shopbeam Actionscript library source file in the example on this repo here: http://shopbeam.github.io/com/shopbeam/Shopbeam.as.
 
-In order for MovieClips to link to Shopbeam products, ensure your MovieClips have instance names (for the example above: movieClip1 and movieClip2). Once you have your MovieClip instance name you need a product ID to pair with it. To get a product ID search http://www.shopbeam.com/products for the product you'd like to link to and obtain the product ID for that product from the product detail modal on that page on the tab titled 'Product ID'.
+In order for MovieClips to link to Shopbeam products, ensure your MovieClips have instance names (for the example above: movieClip1 and movieClip2). Once you have your MovieClip instance name you need a product ID to pair with it. To get a product ID, please fill out our request form at http://www.shopbeam.com/request with the required info.
 
-> For testing purposes you can login to https://www.shopbeam.com/products using the credentials:
+> For testing purposes you can use the following
 >
 > Email: widgetExample@shopbeam.com  
 > Password: widgetExample
@@ -69,5 +69,3 @@ The only Shopbeam requirements for the `<object>` embed are an `id=` attribute v
 A unique identifier for each widget embed is required and is referred to as a `UUID`. The value of the UUID for one instance of an Shopbeam widget embed can be any series of characters as long as it is unique to the page from other Shopbeam widget embed's unique identifiers. If your widget is being served on a page you do not fully control, such as through an ad network, the UUID for your embed would need to be a globally unique identifier such as a Guid to avoid any potential conflicts with other Shopbeam embeds. 
 
 > You can generate you're own Guid using any Guid generator for example: http://www.guidgenerator.com/
-
-A working example of a Shopbeam Flash Widget embed can be found here: http://yaplas.github.io/.
