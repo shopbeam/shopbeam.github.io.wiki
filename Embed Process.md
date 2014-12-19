@@ -28,7 +28,7 @@ public class YourDocumentClass extends MovieClip {
 }
 ```
 
-You can find the com.shopbeam Actionscript library source file in the example on this repo here: http://shopbeam.github.io/com/shopbeam/Shopbeam.as.
+You can find the com.shopbeam Actionscript library source file in the example on this repo here: http://demo.shopbeam.com/examples/com/shopbeam/Shopbeam.as.
 
 In order for MovieClips to link to Shopbeam products, ensure your MovieClips have instance names (for the example above: movieClip1 and movieClip2). Once you have your MovieClip instance name you need a product ID to pair with it. To get a product ID, please fill out our request form at http://www.shopbeam.com/request with the required info.
 
