@@ -1,6 +1,10 @@
-##Flash
+## HTML5
 
-#### Linking MovieClips to Shopbeam products
+### Linking elements to Shopbeam Products
+
+## Flash
+
+#### Linking MovieClips to Shopbeam Products
 
 In "YourDocumentClass" file instantiate the Shopbeam library with your API key. Once instantiated call the onClickGoToProduct function of your Shopbeam object passing the MovieClip name and product ID as arguments to wire up a MovieClip to the Shopbeam product lightbox like:
 
@@ -35,7 +39,7 @@ In order for MovieClips to link to Shopbeam products, ensure your MovieClips hav
 
 Once you have both a MovieClip instance name and a product ID you can call the Actionscript function `shopbeam.onClickGoToProduct` passing your MovieClip instance name and the product ID as function arguments which will make those MovieClips link to products in Shopbeam on-site product lightboxes. 
 
-#### Embedding your Shopbeam enabled SWF
+#### Embedding your Shopbeam Enabled SWF
 
 Two page elements are required for a Shopbeam enabled swf to successfully launch product detail modals. One is the `<script>` tag with the Shopbeam Javascript library. 
 
