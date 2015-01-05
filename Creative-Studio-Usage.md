@@ -41,7 +41,7 @@
     document.getElementsByTagName('head')[0].appendChild(js);
   }();
   ```
-  > Characters in brackets [] require embed instance specific values, final values will have no brackets []. 
+  > Characters in brackets [[X]] require embed instance specific values, final values will have no brackets. 
 
 5. Save and Publish
 
