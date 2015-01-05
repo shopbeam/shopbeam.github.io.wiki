@@ -2,7 +2,7 @@
 
 #### Linking Elements to Shopbeam Products
 
-**** Shoppable Product (Any image can become Shoppable + Rollover w/ Product Details)
+****Shoppable Product (Any image can become Shoppable + Rollover w/ Product Details)****
 
 ```html
 <script class="shopbeam-script" type="text/javascript" 
@@ -15,7 +15,7 @@ data-shopbeam-url="/v1/products?id=[VariantID]&image=
 [Image # to be displayed on modal]&apiKey=[ApiKey]" />
 ```
 
-****Custom Shoppable Link (any <a> tag can become Shoppable)
+****Custom Shoppable Link (any <a> tag can become Shoppable)****
 
 ```html
 <script class="shopbeam-script" type="text/javascript" 
