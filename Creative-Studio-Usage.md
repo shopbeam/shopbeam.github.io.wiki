@@ -51,7 +51,7 @@
 
   ![placement section](http://shopbeam.github.io/examples/img/flite-placement.png)
 
-7. Copy the tags code, and paste in the page you want to publish the AD.
+7. Copy the tags code, and paste it in the Ad Server of your choice.
 
   ![copy the tags code](http://shopbeam.github.io/examples/img/flite-placement-tag.png)
 
