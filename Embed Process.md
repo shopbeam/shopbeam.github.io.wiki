@@ -2,6 +2,32 @@
 
 #### Linking Elements to Shopbeam Products
 
+**** Shoppable Product (Any image can become Shoppable + Rollover w/ Product Details)
+
+```html
+<script class="shopbeam-script" type="text/javascript" 
+src="https://www.shopbeam.com/js/widget.loader.js" async="true"></script>
+<img class="nopin" src="https://cloudinary-a.akamaihd.net/shopbeam/image/fetch/
+w_[width size]/[Source Image URL Decoded]" width="[X]" height="[X]" 
+alt="[Brand Name - Product Name]" 
+id="shopbeam-widget-image-placeholder-[Random UUID]" 
+data-shopbeam-url="/v1/products?id=[VariantID]&image=
+[Image # to be displayed on modal]&apiKey=[ApiKey]" />
+```
+
+****Custom Shoppable Link (any <a> tag can become Shoppable)
+
+```html
+<script class="shopbeam-script" type="text/javascript" 
+src="https://www.shopbeam.com/js/widget.loader.js" async="true"></script>
+<a data-shopbeam-url="/v1/products?id=[Variant ID]&
+image=[Image # to be displayed on modal]&
+apiKey=[Api Key]" href="javascript:void(0)" 
+title="[Brand Name - Product Name]" 
+id="shopbeam-widget-text-link-[Random UUID]"></a>
+```
+
+
 ## Flash
 
 #### Linking MovieClips to Shopbeam Products
