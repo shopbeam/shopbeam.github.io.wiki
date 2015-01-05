@@ -15,6 +15,11 @@ data-shopbeam-url="/v1/products?id=[[VariantID]]&image=
 [[Image # to be displayed on modal]]&apiKey=[[ApiKey]]" />
 ```
 
+> For testing purposes you can use the following:
+>
+> ApiKey: a47db8fc-e16f-47d3-86d8-a2b6a4e2e5dd
+> Product ID: 9184549
+
 **Custom Shoppable Link (any A tag can become Shoppable)**
 
 ```html
@@ -26,6 +31,11 @@ apiKey=[[Api Key]]" href="javascript:void(0)"
 title="[[Brand Name - Product Name]]" 
 id="shopbeam-widget-text-link-[[Random UUID]]"></a>
 ```
+
+> For testing purposes you can use the following:
+>
+> ApiKey: a47db8fc-e16f-47d3-86d8-a2b6a4e2e5dd
+> Product ID: 9184549
 
 
 ## Flash
