@@ -8,11 +8,11 @@
 
   ![set the size](http://shopbeam.github.io/examples/img/flite-set-size.png)
 
-3. Add a WebView component in the body, set the same width and height if it were necesary.
+3. Add a WebView component in the body, set the same width and height if it were necessary.
 
   ![use WebView component](http://shopbeam.github.io/examples/img/flite-webview.png)
 
-4. Paste this code into the WebView Javascript textarea:
+4. Paste this code into the WebView Javascript text area:
   
   ```js
   !function() {
@@ -55,4 +55,4 @@
 
   ![copy the tags code](http://shopbeam.github.io/examples/img/flite-placement-tag.png)
 
-You can find a working example here <http://yaplas.github.io/flite-javascript-only.html>
+You can find a working example here <http://demo.shopbeam.com/examples/flite-javascript-only.html>
