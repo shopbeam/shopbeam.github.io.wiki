@@ -11,7 +11,7 @@ src="https://www.shopbeam.com/js/widget.loader.js" async="true"></script>
 w_[[width size]]/[[Source Image URL Encoded]]" width="[[X]]" height="[[X]]" 
 alt="[Brand Name - Product Name]" 
 id="shopbeam-widget-image-placeholder-[Random UUID]" 
-data-shopbeam-url="/v1/products?id=[[VariantID]]&image=
+data-shopbeam-url="/v1/products?id=[[Product ID]]&image=
 [[Image # to be displayed on modal]]&apiKey=[[ApiKey]]" />
 ```
 
@@ -26,7 +26,7 @@ data-shopbeam-url="/v1/products?id=[[VariantID]]&image=
 ```html
 <script class="shopbeam-script" type="text/javascript" 
 src="https://www.shopbeam.com/js/widget.loader.js" async="true"></script>
-<a data-shopbeam-url="/v1/products?id=[[Variant ID]]&
+<a data-shopbeam-url="/v1/products?id=[[Product ID]]&
 image=[[Image # to be displayed on modal]]&
 apiKey=[[Api Key]]" href="javascript:void(0)" 
 title="[[Brand Name - Product Name]]" 
@@ -107,3 +107,11 @@ The only Shopbeam requirements for the `<object>` embed are an `id=` attribute v
 A unique identifier for each widget embed is required and is referred to as a `UUID`. The value of the UUID for one instance of an Shopbeam widget embed can be any series of characters as long as it is unique to the page from other Shopbeam widget embed's unique identifiers. If your widget is being served on a page you do not fully control, such as through an ad network, the UUID for your embed would need to be a globally unique identifier such as a Guid to avoid any potential conflicts with other Shopbeam embeds. 
 
 > You can generate you're own Guid using any Guid generator for example: http://www.guidgenerator.com/
+
+#### Api Key
+
+Request an ApiKey by emailing ads@shopbeam.com
+
+### Product ID
+
+Request required product ids by filling out our [Request Form](shopbeam.com/request)
