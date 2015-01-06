@@ -30,7 +30,9 @@ src="https://www.shopbeam.com/js/widget.loader.js" async="true"></script>
 image=[[Image # to be displayed on modal]]&
 apiKey=[[Api Key]]" href="javascript:void(0)" 
 title="[[Brand Name - Product Name]]" 
-id="shopbeam-widget-text-link-[[Random UUID]]">[[ANY ELEMENT YOU WANT TO BE MADE SHOPPABLE]]</a>
+id="shopbeam-widget-text-link-[[Random UUID]]">
+[[ANY ELEMENT YOU WANT TO BE MADE SHOPPABLE]]
+</a>
 ```
 
 > For testing purposes you can use the following:
