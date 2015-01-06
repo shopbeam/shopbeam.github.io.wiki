@@ -73,6 +73,7 @@ In order for MovieClips to link to Shopbeam products, ensure your MovieClips hav
 > For testing purposes you can use the following:
 >
 > ApiKey: a47db8fc-e16f-47d3-86d8-a2b6a4e2e5dd
+>
 > Product ID: 9184549
 
 Once you have both a MovieClip instance name and a product ID you can call the Actionscript function `shopbeam.onClickGoToProduct` passing your MovieClip instance name and the product ID as function arguments which will make those MovieClips link to products in Shopbeam on-site product modals. 
